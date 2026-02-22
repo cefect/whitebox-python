@@ -22,6 +22,8 @@ temp/
 whitebox/__MACOSX/
 **/.DS_Store
 
+*.code-workspace
+
 # C extensions
 *.so
 
