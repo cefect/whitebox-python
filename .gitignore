@@ -14,7 +14,7 @@ whitebox/testdata/flow_accum.tif
 whitebox/testdata/smoothed.tif
 whitebox/whitebox_tools
 whitebox/whitebox_runner
-whitebox/WhiteboxTools_linux_amd64.zip
+*WhiteboxTools_linux_amd64.zip
 dev/
 .vscode/
 _build/
